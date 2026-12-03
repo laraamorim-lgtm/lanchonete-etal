@@ -4,3 +4,7 @@
 - Hambúrguer - R$ 12,00
 - Refrigerantes - R$ 5,00
 - Sucos - 5,00
+
+Combos:
+x-tudo + agua
+x-tudo + suco
